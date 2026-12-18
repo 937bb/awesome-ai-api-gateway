@@ -46,6 +46,12 @@ An open source API management project often used for model access aggregation an
 
 Search keywords: `one-api`, `openai proxy`, `ai gateway`
 
+### ai-panel
+
+MIT-licensed, self-hosted AI API gateway and token relay written in Go (Kratos) and React. It provides OpenAI and Anthropic compatibility with cross-protocol conversion, multi-upstream key pools with automatic failover, RPM/TPM rate limits, and prepaid usage billing.
+
+- GitHub: https://github.com/ai-dashboad/ai-panel
+
 ## Client Integrations
 
 ### API Aggregation Platforms
