@@ -32,6 +32,16 @@ Best for:
 - Teams that need model routing and usage tracking
 - Apps that need one integration layer for multiple model providers
 
+### SealedIn
+
+SealedIn is a privacy-focused AI router with no account or registration required, offering uncensored models and abliterated routes through an OpenAI-compatible API.
+
+- Website: https://sealedin.ai/
+- Documentation: https://sealedin.ai/docs
+- Model catalog and pricing: https://sealedin.ai/models
+- Free public MCP model discovery: https://sealedin.ai/mcp
+- Inference is separate and prepaid.
+
 ## Open Source Gateways
 
 ### New API
