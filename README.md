@@ -17,6 +17,8 @@ Website: https://www.modelportglobal.com/
 
 ## Hosted Gateway
 
+- [Vooqi API (伍六七API)](https://vooqi.xyz/) - Third-party paid multi-model API gateway with publicly listed [usage-based prices](https://vooqi.xyz/model-plaza).
+
 ### ModelPort Global
 
 ModelPort Global is a unified AI API gateway for connecting applications to multiple model providers through familiar API patterns.
